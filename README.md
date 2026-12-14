@@ -2,6 +2,9 @@
 
 Lets an AI assistant explain RealtyJuggler, walk a realtor through tasks, or do the work in a browser signed in to RealtyJuggler.
 
+## Guides for realtors
+Plain-language guides, as web pages and PDFs, in [guides/](https://github.com/realtyjuggler/realty-juggler-ai-skills/tree/main/guides): what a skills file is, which apps work, installing the skill in Claude, ChatGPT or Gemini (free plans), and using it. Downloads: [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest).
+
 ## Install
 Copy the whole `realtyjuggler` folder (SKILL.md plus `references/`) to your AI tool's skills folder. Upgrading: delete the old `realtyjuggler` folder first; don't copy over it, or files from the old version stay behind.
 

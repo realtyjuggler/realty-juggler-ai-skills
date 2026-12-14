@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="The RealtyJuggler skills file is a folder with one main page, read every time, and 15 topic pages, opened only when needed.">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="360" fill="#ffffff"/>
+
+  <!-- Folder -->
+  <rect x="20" y="20" width="640" height="320" fill="#f7fafc" stroke="#9fb3c8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="40" y="48" font-size="15" font-weight="700" fill="#1d2733">The skills file: a folder of written pages</text>
+
+  <!-- Main page -->
+  <rect x="40" y="66" width="220" height="250" fill="#e8f0f8" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="56" y="94" font-size="16" font-weight="700" fill="#1f4e79">Main page</text>
+  <text x="56" y="112" font-size="12" fill="#5a6673" font-family="Menlo, monospace">SKILL.md</text>
+  <text x="56" y="142" font-size="13" font-weight="700" fill="#1d2733">Read every time</text>
+  <text x="56" y="172" font-size="13" fill="#1d2733">• How RealtyJuggler works</text>
+  <text x="56" y="198" font-size="13" fill="#1d2733">• House rules (ask first)</text>
+  <text x="56" y="224" font-size="13" fill="#1d2733">• Explain, Guide or Do</text>
+  <text x="56" y="250" font-size="13" fill="#1d2733">• Table of contents</text>
+  <text x="56" y="268" font-size="12" fill="#5a6673">  (which page has what)</text>
+
+  <!-- Arrow from table of contents to topic pages -->
+  <line x1="262" y1="246" x2="298" y2="246" stroke="#1f4e79" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Topic pages -->
+  <text x="304" y="94" font-size="16" font-weight="700" fill="#1f4e79">Topic pages</text>
+  <text x="304" y="112" font-size="12" fill="#5a6673">Opened only when needed</text>
+
+  <g font-size="12.5" fill="#1d2733">
+    <rect x="304" y="128" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="314" y="145" font-weight="600">Contacts &amp; prospects</text>
+    <text x="314" y="160" font-size="11" fill="#5a6673" font-family="Menlo, monospace">records.md</text>
+
+    <rect x="476" y="128" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="486" y="145" font-weight="600">Email</text>
+    <text x="486" y="160" font-size="11" fill="#5a6673" font-family="Menlo, monospace">email.md</text>
+
+    <rect x="304" y="176" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="314" y="193" font-weight="600">Tasks &amp; calendar</text>
+    <text x="314" y="208" font-size="11" fill="#5a6673" font-family="Menlo, monospace">tasks-calendar.md</text>
+
+    <rect x="476" y="176" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="486" y="193" font-weight="600">Deals</text>
+    <text x="486" y="208" font-size="11" fill="#5a6673" font-family="Menlo, monospace">deals.md</text>
+
+    <rect x="304" y="224" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="314" y="241" font-weight="600">Importing &amp; exporting</text>
+    <text x="314" y="256" font-size="11" fill="#5a6673" font-family="Menlo, monospace">import-export.md</text>
+
+    <rect x="476" y="224" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="486" y="241" font-weight="600">Settings</text>
+    <text x="486" y="256" font-size="11" fill="#5a6673" font-family="Menlo, monospace">settings.md</text>
+
+    <rect x="304" y="272" width="160" height="40" fill="#ffffff" stroke="#b8c7d6"/>
+    <text x="314" y="289" font-weight="600">Follow-up &amp; call lists</text>
+    <text x="314" y="304" font-size="11" fill="#5a6673" font-family="Menlo, monospace">followup.md</text>
+
+    <rect x="476" y="272" width="160" height="40" fill="#ffffff" stroke="#b8c7d6" stroke-dasharray="4 3"/>
+    <text x="556" y="297" text-anchor="middle" font-weight="600" fill="#5a6673">+ 8 more pages</text>
+  </g>
+</svg>
