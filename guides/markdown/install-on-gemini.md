@@ -25,10 +25,10 @@ In Gemini there's one way, and it's the same on every plan: upload the file your
 |---|---|---|
 | Upload it yourself | Free and paid Google AI plans, personal accounts | You upload each new version |
 
-1. Click this link: [realtyjuggler-skill.zip](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler-skill.zip). The file goes to your Downloads folder. Leave it as it is: don't double-click or unzip it.
+1. Click this link: [realtyjuggler.skill](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler.skill). The file goes to your Downloads folder. Leave it as it is: don't double-click or open it.
 2. In Gemini's left menu, click "Customize". (If you don't see it, click "More" first.)
 3. At the top, click "Skills", then "Create", then "Upload".
-4. Choose `realtyjuggler-skill.zip` and click "Open", then "Continue" and "Upload".
+4. Choose `realtyjuggler.skill` and click "Open", then "Continue" and "Upload".
 5. Check the details Gemini shows, then click "Create".
 
 ## Try it

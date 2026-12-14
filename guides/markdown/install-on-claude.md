@@ -51,9 +51,9 @@ To add it from Claude's plugin directory:
 That's all. When we publish a new version, Claude gets it for you: nothing to download.
 
 ### Way 2: upload the file yourself
-1. Click this link: [realtyjuggler-skill.zip](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler-skill.zip). The file goes to your Downloads folder. Leave it as it is: don't double-click or unzip it.
+1. Click this link: [realtyjuggler.skill](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler.skill). The file goes to your Downloads folder. Leave it as it is: don't double-click or open it.
 2. In Claude's left menu, click "Plugins", then "Add", then "Upload plugin".
-3. Choose `realtyjuggler-skill.zip` from your Downloads folder.
+3. Choose `realtyjuggler.skill` from your Downloads folder.
 4. Go to "Customize", then "Skills", and check that the switch next to realtyjuggler is on.
 
 If you don't see "Plugins" in the left menu: go to "Customize", then "Skills", click "+", then "+ Create skill", then "Upload a skill", and choose the same file.
@@ -61,7 +61,7 @@ If you don't see "Plugins" in the left menu: go to "Customize", then "Skills", c
 ### Way 3 (hardest): your company adds it for everyone (Team and Enterprise)
 This is for the Owner of a Claude Team or Enterprise account. Everyone else: ask your Owner, then skip to "Try it".
 
-1. Download `realtyjuggler-skill.zip` as in way 2, step 1.
+1. Download `realtyjuggler.skill` as in way 2, step 1.
 2. Go to "Organization settings", then "Plugins & skills", and upload the file there.
 3. Choose who gets it. "Installed by default" puts it in everyone's Claude; members can still switch it off. "Required" means they can't.
 
