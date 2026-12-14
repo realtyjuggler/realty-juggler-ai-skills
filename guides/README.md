@@ -7,9 +7,9 @@ The skill itself is in [skills/realtyjuggler](../skills/realtyjuggler) in this r
 | # | Guide | Read | PDF |
 |---|---|---|---|
 | 1 | What is a skills file? (and which apps work with it) | [Read](markdown/what-is-a-skills-file.md) | [PDF](pdf/what-is-a-skills-file.pdf) |
-| 2 | Installing the skill in Claude (free plan) | [Read](markdown/install-on-claude.md) | [PDF](pdf/install-on-claude.pdf) |
-| 3 | Installing the skill in ChatGPT (free plan) | [Read](markdown/install-on-chatgpt.md) | [PDF](pdf/install-on-chatgpt.pdf) |
-| 4 | Installing the skill in Gemini (free plan) | [Read](markdown/install-on-gemini.md) | [PDF](pdf/install-on-gemini.pdf) |
+| 2 | Installing the skill in Claude (all plans) | [Read](markdown/install-on-claude.md) | [PDF](pdf/install-on-claude.pdf) |
+| 3 | Installing the skill in ChatGPT (all plans) | [Read](markdown/install-on-chatgpt.md) | [PDF](pdf/install-on-chatgpt.pdf) |
+| 4 | Installing the skill in Gemini (all plans) | [Read](markdown/install-on-gemini.md) | [PDF](pdf/install-on-gemini.pdf) |
 | 5 | Using the RealtyJuggler skill | [Read](markdown/using-the-skill.md) | [PDF](pdf/using-the-skill.pdf) |
 
 New to AI? Start with guide 1.

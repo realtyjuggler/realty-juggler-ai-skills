@@ -4,6 +4,9 @@
 
 Do this once, on a computer, at gemini.google.com. It takes about five minutes. After that the skill is there in every chat.
 
+## Which way is right for you?
+In Gemini there is one way for every plan: upload the file yourself. The steps are the same on the free plan and on paid Google AI plans. Gemini has no public directory to install skills from, and a company can't add a skill for all its staff: each person uploads it (or is invited to it by email).
+
 ## 1. Sign in to Gemini
 1. Go to [gemini.google.com](https://gemini.google.com).
 2. Sign in with your Google account. It must be a personal Google account (not one from work or school), and you must be 18 or older. The free plan is enough.
@@ -32,7 +35,8 @@ There's no Gemini extension to install. Gemini is built into Google Chrome: clic
 - Gemini in Chrome doesn't use the RealtyJuggler skill. For RealtyJuggler questions, use gemini.google.com with `@realtyjuggler` as in step 4.
 
 ## Updating later
-When a new version comes out:
+The skill doesn't update itself: the file you uploaded stays that version, and it can't fetch new versions from the internet. New versions are listed on the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest). When one comes out:
+
 1. Download the file again from the link in step 2 (it always gives the newest version).
 2. In Gemini, go to "Customize", then "Skills". Click the three dots next to realtyjuggler, then "Replace skill", and choose the new file.
 3. Open the three dots again: if you see "Install", click it to switch the skill back on.

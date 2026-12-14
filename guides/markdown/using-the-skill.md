@@ -48,4 +48,4 @@ New emails it writes are saved as drafts until you approve them.
 It never pays for anything, changes your billing, or handles passwords. For those, and for work on other websites (such as Google or MailChimp), it gives you the steps to do yourself.
 
 ## Keeping it up to date
-The skill doesn't tell you when a new version comes out. Now and then, look at the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) for a newer version number. The install guide for your app explains how to update.
+If you installed the skill from the Claude or ChatGPT directory, new versions reach you by themselves. If you uploaded the file yourself, it stays the version you uploaded, and the skill doesn't tell you when a new one comes out. Now and then, look at the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) for a newer version number. The install guide for your app explains how to update.
