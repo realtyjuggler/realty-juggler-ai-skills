@@ -2,6 +2,10 @@
 
 Newest first. Version numbers: MAJOR = files renamed, moved or reorganized (delete the old `realtyjuggler` folder and reinstall clean); MINOR = new content or sections; PATCH = corrections only.
 
+## 1.5.2 (2026-12-14)
+- Ready for the Claude plugin directory: the repo now has a plugin manifest (.claude-plugin/plugin.json), a privacy note (PRIVACY.md) and a publisher line in the README. The skill's instructions are unchanged.
+- README install note corrected: download `realtyjuggler-skill.zip` (Claude, Gemini) or `realtyjuggler-chatgpt.md` (ChatGPT) from the latest release and follow the guide for your app in guides/.
+
 ## 1.5.1 (2026-11-21)
 - Install note for Claude's "Upload a plugin" / skill upload screen: upload realtyjuggler.zip (the skill folder only), not RJ_Skills.zip (the whole project).
 

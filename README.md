@@ -2,6 +2,8 @@
 
 Lets an AI assistant explain RealtyJuggler, walk a realtor through tasks, or do the work in a browser signed in to RealtyJuggler.
 
+Published by RealOrganized, Inc., maker of RealtyJuggler. Privacy: [PRIVACY.md](PRIVACY.md). Questions and problems: [GitHub Issues](https://github.com/realtyjuggler/realty-juggler-ai-skills/issues).
+
 ## Guides for realtors
 Plain-language guides, as web pages and PDFs, in [guides/](https://github.com/realtyjuggler/realty-juggler-ai-skills/tree/main/guides): what a skills file is, which apps work, installing the skill in Claude, ChatGPT or Gemini (free plans), and using it. Downloads: [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest).
 
@@ -14,7 +16,7 @@ Copy the whole `realtyjuggler` folder (SKILL.md plus `references/`) to your AI t
 | OpenAI Codex CLI | `~/.codex/skills/` | `.codex/skills/` |
 | Gemini CLI | — | `.gemini/skills/` |
 
-Claude app (upload screen): upload `realtyjuggler.zip`, which holds only the `realtyjuggler` folder with SKILL.md at its top. The project zip (RJ_Skills.zip) fails validation because SKILL.md is nested two folders deep.
+Claude, ChatGPT and Gemini apps: download the ready-made file from the [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) (`realtyjuggler-skill.zip` for Claude and Gemini, `realtyjuggler-chatgpt.md` for ChatGPT) and follow the install guide for your app in [guides/](https://github.com/realtyjuggler/realty-juggler-ai-skills/tree/main/guides). Don't upload GitHub's "Download ZIP" of this repo: SKILL.md is nested too deep in it.
 
 Other tools that support the Agent Skills standard: see https://agentskills.io
 

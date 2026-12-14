@@ -1,0 +1,18 @@
+{
+  "name": "realtyjuggler",
+  "version": "1.5.2",
+  "description": "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a realtor: explaining how it works, walking the user through steps, or doing the work in their browser. Covers contacts, prospects, categories, imports, lead feeds, call lists, tasks, calendar, email, letters, labels, deals, rentals, calculators, commissions, income/expenses, team sharing, account and database cleanup.",
+  "author": {
+    "name": "RealtyJuggler",
+    "url": "https://www.realtyjuggler.com"
+  },
+  "homepage": "https://github.com/realtyjuggler/realty-juggler-ai-skills",
+  "repository": "https://github.com/realtyjuggler/realty-juggler-ai-skills",
+  "license": "MIT",
+  "keywords": [
+    "realtyjuggler",
+    "real-estate",
+    "realtor",
+    "crm"
+  ]
+}

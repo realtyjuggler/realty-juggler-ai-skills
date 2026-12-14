@@ -5,7 +5,7 @@ description: "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a
 
 # RealtyJuggler CRM
 
-Version: 1.5.1 (2026-11-21). Changes: CHANGELOG.md (read it only if the user asks what changed).
+Version: 1.5.2 (2026-12-14). Changes: CHANGELOG.md (read it only if the user asks what changed).
 App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed in).
 
 ## How RealtyJuggler works (use this to explain without opening other files)
