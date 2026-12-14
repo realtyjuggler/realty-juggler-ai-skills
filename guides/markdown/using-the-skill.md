@@ -24,7 +24,7 @@ The assistant can help in three ways. You choose by how you ask.
 - **Guide:** "Walk me through importing my contacts from a spreadsheet." You get numbered steps to follow yourself.
 - **Do it for you:** "Open RealtyJuggler and set up a drip for my new prospects." The assistant does the clicking and typing in your browser.
 
-Explain and Guide work in every app. Do it for you needs a paid plan and a browser add-on (see "Which apps work with the RealtyJuggler skill?"). The skill has been tested most with Claude in Chrome.
+Explain and Guide work in every app. Do it for you needs a paid plan and a browser add-on (see the table at the end of "What is a skills file?"). The skill has been tested most with Claude in Chrome.
 
 ## Having it do the work for you
 These steps are for Claude in Chrome. Other apps work in a similar way.

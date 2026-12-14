@@ -37,3 +37,16 @@ It can help in three ways:
 - **Explain**: tells you how something works.
 - **Guide**: gives you numbered steps to follow.
 - **Do it for you**: if you allow it, some assistants can click through RealtyJuggler in your web browser for you. It asks your permission before anything important, like sending an email or deleting a record.
+
+## Which apps work with it
+Every app below can use the skill to explain RealtyJuggler and give you steps. Having it do tasks for you usually needs a paid plan and a browser add-on. Checked December 2026; these apps change often.
+
+| App | Adding the skill | In the app's store | Doing tasks for you |
+|---|---|---|---|
+| Claude | Every plan, including Free | Store exists; RealtyJuggler not listed yet | Paid plan + Claude in Chrome extension |
+| ChatGPT | Every plan, using a Project | Store exists; RealtyJuggler not listed yet | ChatGPT Chrome extension, or a paid plan |
+| Gemini | Every plan, including free | No store for skills | Not with the skill |
+| Grok | Paid plans | No store for skills | No |
+| Copilot | Paid plan (Microsoft 365 Premium) | No public store for skills | Paid plan, in Microsoft Edge, US only |
+
+The skill has been tested with Claude, ChatGPT and Gemini. It has not been tested with Grok or Copilot yet.
