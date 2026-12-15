@@ -34,7 +34,7 @@ An AI skill that lets Claude, ChatGPT, Gemini and other assistants explain Realt
 When sources disagree: live screen > videos > FAQ > manuals.
 
 ## Install
-- **Claude, ChatGPT or Gemini app:** download from the [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) (`realtyjuggler.skill` for Claude and Gemini; `realtyjuggler-chatgpt-plugin.zip` for ChatGPT's Skills upload; `realtyjuggler-skill-combined.md`, the whole skill in one file, for a ChatGPT Project) and follow the guide for your app in [guides/](guides/). Don't upload the release's "Source code" files or GitHub's "Download ZIP" of this repo.
+- **Claude, ChatGPT or Gemini app:** download from the [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) (`realtyjuggler.skill` for Claude and Gemini, or the same file as `realtyjuggler-skill.zip`; `realtyjuggler-chatgpt-plugin.zip` for ChatGPT's Skills upload; `realtyjuggler-skill-combined.md`, the whole skill in one file, for a ChatGPT Project) and follow the guide for your app in [guides/](guides/). Don't upload the release's "Source code" files or GitHub's "Download ZIP" of this repo.
 - **Coding tools:** copy the whole `skills/realtyjuggler` folder into your skills folder. When upgrading, delete the old folder first.
 
 | Tool | Personal | Project |
