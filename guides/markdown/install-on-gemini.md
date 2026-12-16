@@ -43,6 +43,6 @@ The skill doesn't update itself: the file you uploaded stays that version, and i
 
 1. Download the file again from the link in step 1 (it always gives the newest version).
 2. In Gemini, go to "Customize", then "Skills". Click the three dots next to realtyjuggler, then "Replace skill", and choose the new file.
-3. Open the three dots again: if you see "Install", click it to switch the skill back on.
+3. Reload the page, then check that realtyjuggler is still under "Installed". (Right after the upload Gemini may briefly show the old text; reloading shows the new version.) If it isn't installed, open the three dots and click "Install".
 
 To see which version you have, ask Gemini: "Which version of the realtyjuggler skill do I have?" Gemini can't check the internet for a newer one: compare it with the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest).

@@ -50,7 +50,7 @@ On these work plans, ChatGPT has its own Skills page. Your workspace admin decid
 3. Click "Add", then "Upload from your computer", and choose `realtyjuggler-plugin.zip`.
 4. ChatGPT checks the file before the skill is ready. That can take a little while; if it says "Blocked", the skill can't be used: contact us.
 
-Admins on Enterprise and Edu can also add the skill once for the whole workspace, so members don't each upload it.
+Admins on Enterprise and Edu can also add the skill once for the whole workspace, so members don't each upload it. On the "Plugins" tab, "Add" > "Upload plugin archive" takes the same zip as a plugin, but only if your admin allows plugin uploads; otherwise it says "Workspace plugin upload permission required".
 
 ### Way 3 (hardest): put the file in a ChatGPT Project (all plans)
 In this way the skill lives in a Project: a folder for chats that share the same instructions and files. You ask your RealtyJuggler questions in chats inside that project.
