@@ -48,13 +48,16 @@ When sources disagree: live screen > videos > FAQ > manuals.
 
 ## Install
 - **Claude, ChatGPT or Gemini app:** download from the [latest release](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest) (`realtyjuggler.skill` for Claude and Gemini, or the same file as `realtyjuggler-skill.zip`; `realtyjuggler-plugin.zip` for ChatGPT's Skills upload (also on releases under its old name, `realtyjuggler-chatgpt-plugin.zip`); `realtyjuggler-skill-combined.md`, the whole skill in one file, for a ChatGPT Project) and follow the guide for your app in [guides/](guides/). Don't upload the release's "Source code" files or GitHub's "Download ZIP" of this repo.
+- **Claude, with automatic updates:** this repo is also a plugin marketplace. In claude.ai: "Customize" > "Plugins" > "Add" > "Add marketplace" > `realtyjuggler/realty-juggler-ai-skills`. In Claude Code: `/plugin marketplace add realtyjuggler/realty-juggler-ai-skills`, then `/plugin install realtyjuggler@realtyjuggler` (turn on auto-update for the marketplace in `/plugin` > Marketplaces).
 - **Coding tools:** copy the whole `skills/realtyjuggler` folder into your skills folder. When upgrading, delete the old folder first.
 
 | Tool | Personal | Project |
 |---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 | OpenAI Codex CLI | `~/.codex/skills/` | `.codex/skills/` |
-| Gemini CLI | — | `.gemini/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| Antigravity (app, CLI, IDE) | `~/.gemini/config/skills/` or `~/.agents/skills/` | `.agents/skills/` |
+| Several tools at once | `~/.agents/skills/` (read by Antigravity and Gemini CLI) | `.agents/skills/` |
 
 Other tools: see [agentskills.io](https://agentskills.io). To do work (not just explain), the AI needs a browser signed in to RealtyJuggler.
 

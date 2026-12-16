@@ -2,6 +2,11 @@
 
 Newest first. Version numbers: MAJOR = files renamed, moved or reorganized (delete the old `realtyjuggler` folder and reinstall clean); MINOR = new content or sections; PATCH = corrections only.
 
+## 1.7.0 (2026-12-16)
+- Automatic updates without the directory: this repo is now a Claude plugin marketplace (.claude-plugin/marketplace.json). Add it once in claude.ai ("Customize" > "Plugins" > "Add" > "Add marketplace" > realtyjuggler/realty-juggler-ai-skills) or Claude Code, and new versions arrive by themselves. Team and Enterprise Owners can use "Sync from GitHub" for the whole office.
+- Ask the skill whether you have the latest version: it gives its version and, if it can browse, compares it with the newest release and gives the update steps. It never checks on its own.
+- Install guides checked against the OpenAI, Claude and Google help pages (16 December 2026): Claude's new upload path ("Customize" > "Skills" > "Add" > "Upload skill"), picking the skill with "/", the "User-created skills" setting for Owners; ChatGPT Skills on Healthcare plans too; Gemini skills picked with "/" or "@". README lists the Antigravity skill folders.
+
 ## 1.6.0 (2026-12-16)
 - Texting setup from the new SMS Texting Setup manual (Twilio_Setup_Manual.pdf): step-by-step Twilio account setup and connection, upgrading the Twilio account, and the US A2P 10DLC registration with tips for the consent question. New sections in email.md; Call Capture, the Twilio Text Phone dialer, driving directions by text and SMS Alarms got the manual's details.
 - Clearer description: it names the three ways of working (Explain, including advice; Guide; Do) and says you can ask the skill about itself.

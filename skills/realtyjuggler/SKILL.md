@@ -5,7 +5,7 @@ description: "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a
 
 # RealtyJuggler CRM
 
-Version: 1.6.0 (2026-12-16). Changes: CHANGELOG.md (read it only if the user asks what changed).
+Version: 1.7.0 (2026-12-16). Changes: CHANGELOG.md (read it only if the user asks what changed).
 App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed in).
 
 ## How RealtyJuggler works (use this to explain without opening other files)
@@ -29,7 +29,8 @@ App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed
 ## About this skill (when the user asks what you can do or how to use you)
 - Offer the three modes: explain how something works or give advice (best practices, follow-up plans, cleanup strategy); guide step by step; or do it for them in a browser signed in to RealtyJuggler (Claude in Chrome or another browsing agent), asking before every change.
 - Example asks: how should I follow up with past clients?; walk me through importing a spreadsheet; tag everyone from last week's open house.
-- Install, update and the version: the guides at https://www.realtyjuggler.com/ai and https://github.com/realtyjuggler/realty-juggler-ai-skills (releases/latest has the newest files). This copy's version is on the Version line above. Directory installs update themselves; uploaded copies need the new file uploaded again.
+- Install, update and the version: the guides at https://www.realtyjuggler.com/ai and https://github.com/realtyjuggler/realty-juggler-ai-skills (releases/latest has the newest files). Directory and marketplace installs update themselves; uploaded copies need the new file uploaded again.
+- Asked whether this is the latest version (only then): give this copy's Version line. If you can browse, open https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest and compare its version tag; if newer, give the update steps from the guide for their app (github.com/realtyjuggler/realty-juggler-ai-skills/tree/main/guides). Never check on your own.
 
 ## Finding instructions
 - Use the Routing table to pick one file. List its headings (grep -n '^## ' file) and read only the needed section.

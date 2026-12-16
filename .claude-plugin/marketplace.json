@@ -1,0 +1,15 @@
+{
+  "name": "realtyjuggler",
+  "owner": {
+    "name": "RealtyJuggler",
+    "url": "https://www.realtyjuggler.com"
+  },
+  "description": "The official RealtyJuggler CRM skill for AI assistants, from RealOrganized, Inc.",
+  "plugins": [
+    {
+      "name": "realtyjuggler",
+      "source": "./",
+      "description": "Explain, guide or do anything in RealtyJuggler CRM: contacts, leads, follow-up, email and texting, deals, money and database cleanup."
+    }
+  ]
+}

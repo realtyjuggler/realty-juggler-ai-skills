@@ -2,7 +2,7 @@
 
 # Installing the RealtyJuggler skill in Claude
 
-*A short guide for RealtyJuggler users. Covers every Claude plan, from Free to Enterprise. Checked against Claude's help pages, December 2026.*
+*A short guide for RealtyJuggler users. Covers every Claude plan, from Free to Enterprise. Checked against Claude's help pages, 16 December 2026.*
 
 Do this once, on a computer, in Google Chrome. It takes about five minutes. There are two parts:
 
@@ -31,10 +31,11 @@ There are three ways, from easiest to hardest. Pick the first one that fits you.
 | Way | Plans | New versions |
 |---|---|---|
 | 1. Claude directory | All plans, Free included | Arrive by themselves |
+| 1b. Add our marketplace | All plans, Free included | Arrive by themselves |
 | 2. Upload it yourself | All plans, Free included | You upload each new version |
-| 3. Company-wide | Team and Enterprise (an Owner does it) | The Owner uploads each new version |
+| 3. Company-wide | Team and Enterprise (an Owner does it) | Arrive by themselves with "Sync from GitHub"; otherwise the Owner uploads each one |
 
-If you can't find RealtyJuggler in the directory, use way 2. If your office has a Claude Team or Enterprise account, ask the person who runs it about way 3.
+If you can't find RealtyJuggler in the directory, use way 1b. If your office has a Claude Team or Enterprise account, ask the person who runs it about way 3.
 
 ### First: turn on the setting skills need
 1. In Claude, click your name at the bottom left, then "Settings", then "Capabilities".
@@ -50,31 +51,42 @@ To add it from Claude's plugin directory:
 
 That's all. When we publish a new version, Claude gets it for you: nothing to download.
 
+### Way 1b: add the RealtyJuggler marketplace
+A marketplace is a list of plugins that Claude keeps up to date from where it's published. Ours is on GitHub.
+
+1. In Claude's left menu, click "Customize", then "Plugins".
+2. Click "Add", then "Add marketplace", and type `realtyjuggler/realty-juggler-ai-skills`.
+3. Pick RealtyJuggler from the list, then click "Add".
+4. If you see "Sync automatically", turn it on.
+
+New versions then arrive by themselves, as with way 1. We haven't tested this way in the claude.ai app yet.
+
 ### Way 2: upload the file yourself
 1. Click this link: [realtyjuggler.skill](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler.skill). The file goes to your Downloads folder. Leave it as it is: don't double-click or open it.
-2. In Claude's left menu, click "Plugins", then "Add", then "Upload plugin".
-3. Choose `realtyjuggler.skill` from your Downloads folder.
-4. Go to "Customize", then "Skills", and check that the switch next to realtyjuggler is on.
-
-If you don't see "Plugins" in the left menu: go to "Customize", then "Skills", click "+", then "+ Create skill", then "Upload a skill", and choose the same file.
+2. In Claude's left menu, click "Customize", then "Skills".
+3. Click "Add", then "Upload skill". (If you don't see "Upload skill", click "Upload plugin" instead.)
+4. Choose `realtyjuggler.skill` from your Downloads folder.
+5. Check that realtyjuggler is turned on: click "Turn on" or "Enable" if you see it.
 
 ### Way 3 (hardest): your company adds it for everyone (Team and Enterprise)
 This is for the Owner of a Claude Team or Enterprise account. Everyone else: ask your Owner, then skip to "Try it".
 
 1. Download `realtyjuggler.skill` as in way 2, step 1.
-2. Go to "Organization settings", then "Plugins & skills", and upload the file there.
-3. Choose who gets it. "Installed by default" puts it in everyone's Claude; members can still switch it off. "Required" means they can't.
+2. Go to "Organization settings", then "Plugins & skills", click "Add", then "Upload a skill", and choose the file. Or, so new versions arrive by themselves: click "Add", then "Sync from GitHub" (or "Add marketplace") and enter `realtyjuggler/realty-juggler-ai-skills`.
+3. Choose who gets it under "Default access". "Installed by default" puts it in everyone's Claude; members can still switch it off. "Required" means they can't.
 
-The skill then shows up in each member's "Customize", then "Skills" list. Make sure "Cloud code execution and file creation" and "Skills" are allowed on the "Policy" tab of the same page.
+The skill then shows up in each member's "Customize", then "Skills" list. Make sure "Cloud code execution and file creation" and skills are allowed on the "Policy" tab of the same page. For members to upload their own skills (way 2), also allow "User-created skills" there.
 
 ## Try it
-Start a new chat and ask a RealtyJuggler question, for example: "How do I import my contacts from a spreadsheet into RealtyJuggler?" Claude opens the skill by itself when you mention RealtyJuggler. If an answer sounds general, add "use the realtyjuggler skill" to your question.
+Start a new chat and ask a RealtyJuggler question, for example: "How do I import my contacts from a spreadsheet into RealtyJuggler?" Claude opens the skill by itself when you mention RealtyJuggler. You can also type `/` in the message box and pick realtyjuggler. If an answer sounds general, add "use the realtyjuggler skill" to your question.
 
 Without the Chrome plugin, Claude explains RealtyJuggler and gives you steps to follow, but can't click in RealtyJuggler for you.
 
 ## Updating later
-Does the skill update itself? Only if you added it from the directory (way 1). A file you uploaded (way 2 or 3) stays the version you uploaded: it can't fetch new versions from the internet by itself. New versions are listed on the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest). The Chrome plugin updates itself through Chrome.
+Does the skill update itself? Only if you added it from the directory or our marketplace (way 1 or 1b), or your Owner set up "Sync from GitHub". A file you uploaded (way 2 or 3) stays the version you uploaded: it can't fetch new versions from the internet by itself. New versions are listed on the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest). The Chrome plugin updates itself through Chrome.
 
-- **Way 1:** nothing to do.
+- **Way 1 or 1b:** nothing to do. (Way 1b: if new versions don't show up, open the marketplace and click "Check for updates".)
 - **Way 2:** go to "Customize", then "Skills". Click realtyjuggler, click "...", then "Delete". Then download the file again (the link always gives the newest version) and upload it as in way 2.
-- **Way 3:** the Owner uploads the new file in "Organization settings", then "Plugins & skills". Members don't need to do anything.
+- **Way 3:** with "Sync from GitHub", nothing to do. Otherwise the Owner uploads the new file in "Organization settings", then "Plugins & skills". Members don't need to do anything.
+
+To see which version you have, ask Claude: "Which version of the realtyjuggler skill do I have, and is there a newer one?"

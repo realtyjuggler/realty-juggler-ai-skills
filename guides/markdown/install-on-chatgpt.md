@@ -2,7 +2,7 @@
 
 # Installing the RealtyJuggler skill in ChatGPT
 
-*A short guide for RealtyJuggler users. Covers every ChatGPT plan, from Free to Enterprise. Checked against OpenAI's help pages, December 2026.*
+*A short guide for RealtyJuggler users. Covers every ChatGPT plan, from Free to Enterprise. Checked against OpenAI's help pages, 16 December 2026.*
 
 Do this once, on a computer. It takes about five minutes. There are two parts:
 
@@ -29,10 +29,10 @@ There are three ways, from easiest to hardest. Pick the first one that fits your
 | Way | Plans | New versions |
 |---|---|---|
 | 1. Plugin directory | Listed on all plans; whether you can install it depends on your plan and country | Come through the directory |
-| 2. Upload as a skill | Business, Enterprise and Edu | You (or your admin) upload each new version |
+| 2. Upload as a skill | Business, Enterprise, Healthcare and Edu | You (or your admin) upload each new version |
 | 3. ChatGPT Project | All plans, Free included | You add each new version |
 
-If you can't install RealtyJuggler from the directory, use way 2 on a work account (Business, Enterprise or Edu) and way 3 on Free, Go, Plus or Pro.
+If you can't install RealtyJuggler from the directory, use way 2 on a work account (Business, Enterprise, Healthcare or Edu) and way 3 on Free, Go, Plus or Pro.
 
 ### Way 1 (easiest): install it from the plugin directory
 To install it from ChatGPT's plugin directory:
@@ -40,15 +40,15 @@ To install it from ChatGPT's plugin directory:
 1. In ChatGPT's left menu, click "Plugins".
 2. Search for RealtyJuggler, click it, then click "Install plugin".
 
-Then ask your RealtyJuggler questions in any chat. You don't download anything, and new versions come through the directory.
+Then ask your RealtyJuggler questions in any chat. ChatGPT uses the plugin by itself when it fits; you can also type @ and pick RealtyJuggler. You don't download anything, and new versions come through the directory.
 
-### Way 2: upload it as a skill (Business, Enterprise and Edu)
-On these work plans, ChatGPT has its own Skills page. Your workspace admin decides whether members can upload skills; if you don't see the option, ask them. We haven't tested this way with RealtyJuggler yet.
+### Way 2: upload it as a skill (Business, Enterprise, Healthcare and Edu)
+On these work plans, ChatGPT has its own Skills page. Your workspace admin decides whether members can upload skills (admin settings "Enable skills" and "Enable skill uploading"); if you don't see the option, ask them. We haven't tested this way with RealtyJuggler yet.
 
 1. Download [realtyjuggler-plugin.zip](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler-plugin.zip). It's the skill already packed the way ChatGPT wants it. Leave it as it is: don't double-click or unzip it.
 2. In ChatGPT's left menu, click "Plugins", then the "Skills" tab.
 3. Click "Add", then "Upload from your computer", and choose `realtyjuggler-plugin.zip`.
-4. ChatGPT checks the file before the skill is ready. That can take a little while.
+4. ChatGPT checks the file before the skill is ready. That can take a little while; if it says "Blocked", the skill can't be used: contact us.
 
 Admins on Enterprise and Edu can also add the skill once for the whole workspace, so members don't each upload it.
 
@@ -77,3 +77,5 @@ Does the skill update itself? Only if you installed it from the plugin directory
 - **Way 1:** nothing to download.
 - **Way 2:** delete the old realtyjuggler skill on the "Skills" tab, then upload the new `realtyjuggler-plugin.zip` as in way 2.
 - **Way 3:** in your RealtyJuggler project, remove the old `realtyjuggler-skill-combined.md` from the project's files. Download the file again (the link always gives the newest version) and add it to the project.
+
+To see which version you have, ask ChatGPT: "Which version of the realtyjuggler skill do I have, and is there a newer one?"

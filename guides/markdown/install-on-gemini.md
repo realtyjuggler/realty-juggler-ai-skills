@@ -1,6 +1,6 @@
 # Installing the RealtyJuggler skill in Gemini
 
-*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked December 2026.*
+*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked against Google's help pages, 16 December 2026.*
 
 Do this once, on a computer, at gemini.google.com. It takes about five minutes. There are two parts:
 
@@ -16,7 +16,7 @@ There's no Gemini extension to install. Gemini is built into Google Chrome: clic
 
 - Chatting with Gemini about the page you're on is free.
 - Having Gemini click and type in websites for you needs a paid Google AI plan and is available in the US only.
-- Gemini in Chrome doesn't use the RealtyJuggler skill. For RealtyJuggler questions, use gemini.google.com with `@realtyjuggler`, as in "Try it" below.
+- Gemini in Chrome doesn't use the RealtyJuggler skill. For RealtyJuggler questions, use gemini.google.com and pick the skill, as in "Try it" below.
 
 ## Skills file installation
 In Gemini there's one way, and it's the same on every plan: upload the file yourself. Gemini has no public directory to install skills from, and a company can't add a skill for all its staff: each person uploads it (or is invited to it by email).
@@ -32,7 +32,7 @@ In Gemini there's one way, and it's the same on every plan: upload the file your
 5. Check the details Gemini shows, then click "Create".
 
 ## Try it
-Start a new chat and begin your question with `@realtyjuggler`, for example: "@realtyjuggler How do I import my contacts from a spreadsheet?" Gemini doesn't always use the skill by itself, so start every RealtyJuggler question this way.
+Start a new chat, type `/` (or `@` on newer versions of Gemini), pick realtyjuggler, then ask your question, for example: "How do I import my contacts from a spreadsheet?" Gemini doesn't always use the skill by itself, so start every RealtyJuggler question this way.
 
 If an answer sounds general or doesn't match your screen, ask Gemini to "check the realtyjuggler skill files" and answer again.
 
@@ -44,3 +44,5 @@ The skill doesn't update itself: the file you uploaded stays that version, and i
 1. Download the file again from the link in step 1 (it always gives the newest version).
 2. In Gemini, go to "Customize", then "Skills". Click the three dots next to realtyjuggler, then "Replace skill", and choose the new file.
 3. Open the three dots again: if you see "Install", click it to switch the skill back on.
+
+To see which version you have, ask Gemini: "Which version of the realtyjuggler skill do I have?" Gemini can't check the internet for a newer one: compare it with the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest).

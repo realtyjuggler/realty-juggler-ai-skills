@@ -1,6 +1,6 @@
 {
   "name": "realtyjuggler",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a realtor. Three modes: Explain (how a feature works, plus advice such as follow-up plans, lead handling and database cleanup), Guide (numbered steps the user follows) and Do (the AI does the work in the user's signed-in browser, asking before any change). Also use when the user asks about this skill itself: what it can do, how to ask, or how to install or update it. Covers contacts, prospects, categories, imports, lead feeds, call lists, tasks, calendar, email, texting and Twilio setup, letters, labels, deals, rentals, calculators, commissions, income/expenses, team sharing, account and database cleanup.",
   "author": {
     "name": "RealtyJuggler",
