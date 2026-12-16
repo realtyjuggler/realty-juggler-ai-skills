@@ -45,9 +45,9 @@ Then ask your RealtyJuggler questions in any chat. You don't download anything, 
 ### Way 2: upload it as a skill (Business, Enterprise and Edu)
 On these work plans, ChatGPT has its own Skills page. Your workspace admin decides whether members can upload skills; if you don't see the option, ask them. We haven't tested this way with RealtyJuggler yet.
 
-1. Download [realtyjuggler-chatgpt-plugin.zip](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler-chatgpt-plugin.zip). It's the skill already packed the way ChatGPT wants it. Leave it as it is: don't double-click or unzip it.
+1. Download [realtyjuggler-plugin.zip](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest/download/realtyjuggler-plugin.zip). It's the skill already packed the way ChatGPT wants it. Leave it as it is: don't double-click or unzip it.
 2. In ChatGPT's left menu, click "Plugins", then the "Skills" tab.
-3. Click "Add", then "Upload from your computer", and choose `realtyjuggler-chatgpt-plugin.zip`.
+3. Click "Add", then "Upload from your computer", and choose `realtyjuggler-plugin.zip`.
 4. ChatGPT checks the file before the skill is ready. That can take a little while.
 
 Admins on Enterprise and Edu can also add the skill once for the whole workspace, so members don't each upload it.
@@ -75,5 +75,5 @@ Without the Chrome plugin, ChatGPT explains RealtyJuggler and gives you steps to
 Does the skill update itself? Only if you installed it from the plugin directory (way 1). A file you added yourself (way 2 or 3) stays the version you added: it can't fetch new versions from the internet by itself. New versions are listed on the [download page](https://github.com/realtyjuggler/realty-juggler-ai-skills/releases/latest). The Chrome plugin updates itself through Chrome.
 
 - **Way 1:** nothing to download.
-- **Way 2:** delete the old realtyjuggler skill on the "Skills" tab, then upload the new `realtyjuggler-chatgpt-plugin.zip` as in way 2.
+- **Way 2:** delete the old realtyjuggler skill on the "Skills" tab, then upload the new `realtyjuggler-plugin.zip` as in way 2.
 - **Way 3:** in your RealtyJuggler project, remove the old `realtyjuggler-skill-combined.md` from the project's files. Download the file again (the link always gives the newest version) and add it to the project.

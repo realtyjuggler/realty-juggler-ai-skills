@@ -80,10 +80,34 @@ How it works: one-on-one two-way texts (and MMS: images, flyers converted from P
 - No bulk, scheduled or group texts (legal prior-written-permission rules).
 - First text to each person includes opt-out instructions. Reply STOP → automatic opt-out list / DNC (never text them); START opts back in.
 - Text alerts (new leads, appointments, showings) and Call Capture use the same Twilio setup (followup.md, Call Capture).
-Steps: setup → Guide: RealtyJuggler configures it free by phone, (970) 672-3467; the user needs a Twilio account. Settings live in Main > Settings > Phone > "Phone Settings" [LIVE]: "Your Mobile Phone:", "Twilio Account SID:", "Twilio Auth Token:", "Twilio Phone Number:" (Guide: secrets; the user types them), "Text Links Using:" MMS (Embed) / SMS (Link), "SMS Categories:", "Blocked Phone Numbers (1 per line):", "Twilio: Logs | Billing" links.
+Steps: setup → Set up texting (Twilio) below, or RealtyJuggler configures it free by phone, (970) 672-3467. Settings live in Main > Settings > Phone > "Phone Settings" [LIVE]: "Your Mobile Phone:", "Twilio Account SID:", "Twilio Auth Token:", "Twilio Phone Number:" (Guide: secrets; the user types them), "Text Links Using:" MMS (Embed) / SMS (Link), "SMS Categories:", "Blocked Phone Numbers (1 per line):", "Twilio: Logs | Billing" links.
 Send a text [USER, LIVE]: open the Contact > "SMS Texting" tab (list: Date, Name, Type, Categories; one row per phone, e.g. "Name - Main (phone)") > click the row → SMS Thread screen (Main:SMS Texting:SMS Thread; buttons "Return", "Delete Thread", "Mark Unread"; tabs SMS Thread, Backlinks, Transfer; "Phone:", "Name:", "Categories:") > type in the message box at the bottom > send button (round, right of the box); paperclip = attach a file/image. Prospect and deal records also have an "SMS Texting" tab listing threads with all parties. All threads, or start a new one: Main > SMS Texting; "Show Category:" All, Unfiled, Replied, NOT Replied, DNC. Sending a text = sending a message: show the text and get the user's OK first.
 - Before Twilio setup the SMS screen says "You must activate your Twilio account first." Deleted threads: Settings > Undelete (Show "SMS Thread"). Whether a text counts as a touch: settings.md, Touch tab. Manual: Main > Settings > Phone > Tutorial 74 "SMS Manual".
 Watch out: text only people who know the user; never try to work around the no-bulk rule.
+- From the manual [M:Twilio p.13–14]: replies also alert the user by text; the Main > SMS Texting icon's bubble turns red with unread messages (blue dots mark them). "New Thread" starts a thread from a phone number and links it to a matching Contact or Prospect. The first text to a new person ends with "Txt 'STOP' to end msgs."; a STOP reply gives the number the "DNC" category.
+
+## Set up texting (Twilio) [M:Twilio p.4–12, LIVE]
+How it works: texting, text alerts and Call Capture need the user's own Twilio account and Twilio phone number. Twilio bills directly: numbers from ~$1/month plus under a cent per text; most users spend ~$20/year [M:Twilio p.4, p.12]. The free trial (~$15 credit) can text only the user's own phone, so alerts work on trial but chatting and Call Capture need an upgraded (paid) Twilio account.
+Steps: ALWAYS Guide (phone setup, another site, payment and secret codes; the user types them). Or offer free setup by phone: (970) 672-3467.
+1. In RealtyJuggler: "Account" (upper-right) > "Verify Phone" under the mobile number > type the 4-digit code texted to the phone > "Verify Code" → shows "Verified" [M:Twilio p.5].
+2. Main > Settings > Phone > "Phone Settings": its link opens Twilio's sign-up with a $10 promo code [M:Twilio p.5].
+3. On Twilio: sign up, confirm the email, verify the mobile number. Suggested answers to Twilio's questions: SMS; Alerts & Notifications; With no code at all; 3rd party integrations [M:Twilio p.6–7].
+4. Copy "Account SID" from the Twilio dashboard → RealtyJuggler "Twilio Account SID:" > "Edit…" > paste. Same for "Auth Token" (copy icon; no need to show it) → "Twilio Auth Token:" [M:Twilio p.8–9].
+5. Get a Twilio number: pick a local one (search by area code with Voice, SMS and MMS all ticked) and buy it → paste it into "Twilio Phone Number:" [M:Twilio p.9–10].
+6. "Activate Twilio" > type the code texted to the mobile > "OK" → a red message confirms activation [M:Twilio p.10–11].
+7. To text clients: upgrade Twilio (dashboard "Upgrade Project"; add $20 or more). The manual suggests leaving "Automatic Recharge" disabled; Twilio then emails when funds drop below $10 [M:Twilio p.12]. Then register the number (A2P 10DLC registration below).
+Watch out: Twilio's own screens change often (manual dated Feb 2025); if a Twilio label differs, follow the screen. Never handle the user's Twilio password, Auth Token or card details.
+
+## A2P 10DLC registration (US texting rules) [M:Twilio p.19–33]
+How it works: US carriers block texts from unregistered Twilio numbers (fully since Aug 31, 2023). The user registers a brand and a campaign in their Twilio account so texts aren't filtered, blocked or charged extra. Brand types: Standard (has an EIN, >6,000 texts/year), Low Volume Standard (EIN, <6,000/year), Sole Proprietor (no EIN; most RealtyJuggler users). Register as a direct brand, not a software vendor. Toll-free numbers use a different Twilio process.
+Steps: Guide (on Twilio's site). Campaign form tips from the manual:
+- Use case: Sole Proprietor. Messaging Service: select the existing one.
+- Sample messages #1 and #2 are required (#3–5 optional): a real text the user sent from the SMS Texting page, and the wording of a RealtyJuggler alert (task, appointment, feed).
+- Message contents: usually embedded links and phone numbers.
+- "How do end-users consent" (most common rejection cause): describe each way people opt in: a website form with a privacy policy and consent text (they agree to be contacted by email, text and phone and can reply STOP to opt out); Call Capture codes on "For Sale" signs; existing clients with a prior relationship; or alerts to the user only.
+- Opt-in keyword: START. Opt-in message: the user's usual first text introducing themselves (RealtyJuggler adds the STOP line).
+- After submitting: Twilio says 2–3 weeks; usually 2–3 days (rejections can come within an hour). Check the number shows a green check as registered; if not, add it to the new messaging service.
+Watch out: the manual (pages 29–30) has a full sample registration for a RealtyJuggler user; offer to draft the user's answers from how they really text, for them to paste. Never submit it for them.
 
 ## Newsletters [RPT, WEB: Integrations]
 How it works: RealtyJuggler has no built-in newsletter. Options: eCards (Bulk email / holiday eCard), a bulk email that links or attaches the user's own PDF newsletter (mail-setup.md, Rich formatting), content partners (e.g. Keeping Current Matters), or a newsletter service (MailChimp below; others via print-mail.md, Export mailing list).

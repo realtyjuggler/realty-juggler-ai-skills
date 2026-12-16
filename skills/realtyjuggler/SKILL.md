@@ -1,11 +1,11 @@
 ---
 name: realtyjuggler
-description: "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a realtor: explaining how it works, walking the user through steps, or doing the work in their browser. Covers contacts, prospects, categories, imports, lead feeds, call lists, tasks, calendar, email, letters, labels, deals, rentals, calculators, commissions, income/expenses, team sharing, account and database cleanup."
+description: "Use for anything about RealtyJuggler CRM (realtyjuggler.com) for a realtor. Three modes: Explain (how a feature works, plus advice such as follow-up plans, lead handling and database cleanup), Guide (numbered steps the user follows) and Do (the AI does the work in the user's signed-in browser, asking before any change). Also use when the user asks about this skill itself: what it can do, how to ask, or how to install or update it. Covers contacts, prospects, categories, imports, lead feeds, call lists, tasks, calendar, email, texting and Twilio setup, letters, labels, deals, rentals, calculators, commissions, income/expenses, team sharing, account and database cleanup."
 ---
 
 # RealtyJuggler CRM
 
-Version: 1.5.2 (2026-12-14). Changes: CHANGELOG.md (read it only if the user asks what changed).
+Version: 1.6.0 (2026-12-16). Changes: CHANGELOG.md (read it only if the user asks what changed).
 App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed in).
 
 ## How RealtyJuggler works (use this to explain without opening other files)
@@ -26,6 +26,11 @@ App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed
 - Guide: give numbered steps for the user to do. Always Guide (never Do) for: paying, passwords, phone setup, flyers in Adobe Reader, other sites (Google, MailChimp, Constant Contact, WordPress, lead sites), or when the user prefers.
 - Do: act in the user's browser following Rules; read screens.md (Working in the browser, Select multiple records) first. No browser available → Guide, or work from CSV exports the user provides.
 
+## About this skill (when the user asks what you can do or how to use you)
+- Offer the three modes: explain how something works or give advice (best practices, follow-up plans, cleanup strategy); guide step by step; or do it for them in a browser signed in to RealtyJuggler (Claude in Chrome or another browsing agent), asking before every change.
+- Example asks: how should I follow up with past clients?; walk me through importing a spreadsheet; tag everyone from last week's open house.
+- Install, update and the version: the guides at https://www.realtyjuggler.com/ai and https://github.com/realtyjuggler/realty-juggler-ai-skills (releases/latest has the newest files). This copy's version is on the Version line above. Directory installs update themselves; uploaded copies need the new file uploaded again.
+
 ## Finding instructions
 - Use the Routing table to pick one file. List its headings (grep -n '^## ' file) and read only the needed section.
 - Sections follow: How it works (for explaining) / Steps (for guiding or doing) / Watch out. Parts are omitted when empty.
@@ -39,7 +44,7 @@ App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed
 - "Quoted text" = exact on-screen label (button, link, menu item, field). Unquoted names = screens or sections.
 - A > B > C = click A, then B, then C. "Main > X" = icon X on the Main screen (or X in the left menu).
 - → = leads to / then / use this instead.
-- [V##] = source video tutorial number (index in references/videos.md). [WEB: Page] = realtyjuggler.com/Page (Nov 2026). [FAQ] = realtyjuggler.com/FAQ (Nov 2026). [RPT] = third-party RealtyJuggler CRM review, Nov 2026. [LIVE] = read on the live app, Nov 2026. [USER] = confirmed by the RealtyJuggler team member who maintains this skill, Nov 2026. [M:Name p.N] = RealtyJuggler PDF manual (Manual, Mail, Tasks, Sync, Flyers, Goals, C&R = Commissions and Referrals), page N, realtyjuggler.com/manuals/.
+- [V##] = source video tutorial number (index in references/videos.md). [WEB: Page] = realtyjuggler.com/Page (Nov 2026). [FAQ] = realtyjuggler.com/FAQ (Nov 2026). [RPT] = third-party RealtyJuggler CRM review, Nov 2026. [LIVE] = read on the live app, Nov 2026. [USER] = confirmed by the RealtyJuggler team member who maintains this skill, Nov 2026. [M:Name p.N] = RealtyJuggler PDF manual (Manual, Mail, Tasks, Sync, Flyers, Goals, Twilio = SMS Texting Setup, C&R = Commissions and Referrals), page N, realtyjuggler.com/manuals/.
 - GAP: = not documented; check the live screen or ask the user.
 - "(confirm)" or "with the user's OK" = get the user's approval before this step (see Rules).
 - file.md, Section name = read that section of references/file.md.
@@ -71,7 +76,7 @@ App: https://www.realtyjuggler.com/main/ (use the user's browser, already signed
 - cleanup.md: problem contacts; fix addresses; unfiled records; dead prospects; merge duplicates; blank referral sources; bad emails; database health report; annual housecleaning.
 - followup.md: touch plan and lead-type strategy; touch cycle; daily call list; voice dialer setup and DNC; Top100; Email Feed setup (all feed addresses); Zillow/Trulia Tech Connect; other lead sources (Facebook, Zapier, forms); Call Capture; working new CallNow leads; birthdays, anniversaries and weddings; client appreciation events.
 - tasks-calendar.md: All Tasks; new tasks; task plans (build, apply, rename, delete); default task plans; postcard sequences; AutoTask basics and settings; calendar and appointments; iCalendar feed; alarms and notifications; Google Sync and its errors; phone, tablet and desktop setup.
-- email.md: single email; @ icon / own email program; eCards; bulk email; applying drip sequences; cancelling queued mail; sent mail, read tracking, "Unread" category; opt-outs, bounces, complaints; deliverability; text messages (SMS); newsletters; MailChimp.
+- email.md: single email; @ icon / own email program; eCards; bulk email; applying drip sequences; cancelling queued mail; sent mail, read tracking, "Unread" category; opt-outs, bounces, complaints; deliverability; text messages (SMS); Twilio setup; A2P 10DLC registration; newsletters; MailChimp.
 - mail-setup.md: mail preferences; signature (incl. handwritten); letterhead; mail forms and the letter library; custom eCards; rich formatting, images, page breaks, video; building, renaming and customizing drip sequences and drip tasks; sharing mail forms between accounts.
 - print-mail.md: printed letters; print pending mail; mass print letters; labels, envelopes, return-address labels; printing problems; label queue; Christmas mailing; export mailing lists (mail house, Constant Contact, SendOutCards).
 - deals.md: starting deals and transfers; parties; buyers; listings; closings and contingencies; both sides; cancelled deals; deal AutoTask walkthroughs; Extra Status; showings and feedback; open house visitor log; promotions; signs; lockboxes; homes and investors; commercial; rentals; flyers; client calculators and CMA; deal web links.

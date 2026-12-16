@@ -2,6 +2,12 @@
 
 Newest first. Version numbers: MAJOR = files renamed, moved or reorganized (delete the old `realtyjuggler` folder and reinstall clean); MINOR = new content or sections; PATCH = corrections only.
 
+## 1.6.0 (2026-12-16)
+- Texting setup from the new SMS Texting Setup manual (Twilio_Setup_Manual.pdf): step-by-step Twilio account setup and connection, upgrading the Twilio account, and the US A2P 10DLC registration with tips for the consent question. New sections in email.md; Call Capture, the Twilio Text Phone dialer, driving directions by text and SMS Alarms got the manual's details.
+- Clearer description: it names the three ways of working (Explain, including advice; Guide; Do) and says you can ask the skill about itself.
+- New "About this skill" part in SKILL.md: what to offer when you ask what it can do, example questions, and where to install or update it (realtyjuggler.com/ai and the GitHub releases).
+- Downloads: the plugin file is now `realtyjuggler-plugin.zip` (it isn't only for ChatGPT). Releases still carry the same file as `realtyjuggler-chatgpt-plugin.zip` for older links. The plugin now has the RealtyJuggler icon and links the privacy policy at realtyjuggler.com/Privacy.
+
 ## 1.5.2 (2026-12-14)
 - Ready for the Claude plugin directory: the repo now has a plugin manifest (.claude-plugin/plugin.json), a privacy note (PRIVACY.md) and a publisher line in the README. The skill's instructions are unchanged.
 - README install note corrected: download `realtyjuggler-skill.zip` (Claude, Gemini) or `realtyjuggler-chatgpt.md` (ChatGPT) from the latest release and follow the guide for your app in guides/.
