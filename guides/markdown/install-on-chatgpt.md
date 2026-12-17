@@ -28,14 +28,14 @@ There are three ways, from easiest to hardest. Pick the first one that fits your
 
 | Way | Plans | New versions |
 |---|---|---|
-| 1. Plugin directory | Listed on all plans; whether you can install it depends on your plan and country | Come through the directory |
+| 1. Plugin directory (coming soon) | Will be listed on all plans; whether you can install it depends on your plan and country | Come through the directory |
 | 2. Upload as a skill | Business, Enterprise, Healthcare and Edu | You (or your admin) upload each new version |
 | 3. ChatGPT Project | All plans, Free included | You add each new version |
 
-If you can't install RealtyJuggler from the directory, use way 2 on a work account (Business, Enterprise, Healthcare or Edu) and way 3 on Free, Go, Plus or Pro.
+RealtyJuggler isn't in the plugin directory yet. Until it is (or if you can't install it from there), use way 2 on a work account (Business, Enterprise, Healthcare or Edu) and way 3 on Free, Go, Plus or Pro.
 
-### Way 1 (easiest): install it from the plugin directory
-To install it from ChatGPT's plugin directory:
+### Way 1 (easiest): install it from the plugin directory (coming soon)
+RealtyJuggler isn't listed in the directory yet: use way 2 or 3 until it is. Once it's listed, to install it from ChatGPT's plugin directory:
 
 1. In ChatGPT's left menu, click "Plugins".
 2. Search for RealtyJuggler, click it, then click "Install plugin".

@@ -30,12 +30,12 @@ There are three ways, from easiest to hardest. Pick the first one that fits you.
 
 | Way | Plans | New versions |
 |---|---|---|
-| 1. Claude directory | All plans, Free included | Arrive by themselves |
+| 1. Claude directory (coming soon) | All plans, Free included | Arrive by themselves |
 | 1b. Add our marketplace | All plans, Free included | Arrive by themselves |
 | 2. Upload it yourself | All plans, Free included | You upload each new version |
 | 3. Company-wide | Team and Enterprise (an Owner does it) | Arrive by themselves with "Sync from GitHub"; otherwise the Owner uploads each one |
 
-If you can't find RealtyJuggler in the directory, use way 1b. If your office has a Claude Team or Enterprise account, ask the person who runs it about way 3.
+RealtyJuggler isn't in the Claude directory yet, so for now start with way 1b. If your office has a Claude Team or Enterprise account, ask the person who runs it about way 3.
 
 ### First: turn on the setting skills need
 1. In Claude, click your name at the bottom left, then "Settings", then "Capabilities".
@@ -43,8 +43,8 @@ If you can't find RealtyJuggler in the directory, use way 1b. If your office has
 
 On a Team or Enterprise account, the Owner controls this setting. If you can't turn it on, ask them.
 
-### Way 1 (easiest): add it from the Claude directory
-To add it from Claude's plugin directory:
+### Way 1 (easiest): add it from the Claude directory (coming soon)
+RealtyJuggler isn't listed in the directory yet: use way 1b until it is. Once it's listed, to add it from Claude's plugin directory:
 
 1. In Claude's left menu, click "Customize", then "Plugins", then "Discover".
 2. Search for RealtyJuggler, click it, then click "Add".
