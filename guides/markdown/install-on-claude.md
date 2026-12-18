@@ -2,7 +2,7 @@
 
 # Installing the RealtyJuggler skill in Claude
 
-*A short guide for RealtyJuggler users. Covers every Claude plan, from Free to Enterprise. Checked against Claude's help pages, 16 December 2026.*
+*A short guide for RealtyJuggler users. Covers every Claude plan, from Free to Enterprise. Checked against Claude's help pages, 16 December 2026; installing by hand tested on the free plan, 18 December 2026.*
 
 Do this once, on a computer, in Google Chrome. It takes about five minutes. There are two parts:
 
@@ -14,7 +14,7 @@ Do this once, on a computer, in Google Chrome. It takes about five minutes. Ther
 2. Sign up with your email address or your Google account. The free plan is enough for the skills file.
 
 ## Plugin installation for Chrome (optional, paid plan)
-The Claude in Chrome extension lets Claude click and type in RealtyJuggler while you watch. It needs a paid Claude plan (Pro or higher) and works in Google Chrome only, not on a phone. Install the skills file too (next section): the extension uses it to know RealtyJuggler's buttons and menus.
+The Claude in Chrome extension lets Claude click and type in RealtyJuggler while you watch. It needs a paid Claude plan (Pro or higher): on the free plan it shows "Claude in Chrome requires a paid plan". It works in Google Chrome only, not on a phone. Install the skills file too (next section): the extension uses it to know RealtyJuggler's buttons and menus.
 
 1. Upgrade your Claude account to Pro: click your name at the bottom left and choose the upgrade option.
 2. In Chrome, open the [Claude page in the Chrome Web Store](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) and click "Add to Chrome".
@@ -26,7 +26,7 @@ The Claude in Chrome extension lets Claude click and type in RealtyJuggler while
 With the skill, Claude asks you first before it deletes, imports, sends email or changes many records. Paying and passwords stay with you: Claude gives you the steps instead.
 
 ## Skills file installation
-There are three ways, from easiest to hardest. Pick the first one that fits you.
+There are three ways, from easiest to hardest. Pick the first one that fits you. Dropping the file into a chat and asking Claude to install it does not work: use one of these ways.
 
 | Way | Plans | New versions |
 |---|---|---|
