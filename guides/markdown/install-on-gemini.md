@@ -1,10 +1,10 @@
 # Installing the RealtyJuggler skill in Gemini
 
-*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked against Google's help pages and tested on the free plan, 17 December 2026.*
+*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked against Google's help pages and tested on the free and Pro plans, 18 December 2026.*
 
 Do this once, on a computer, at gemini.google.com. It takes about five minutes. There are two parts:
 
-- **Plugin installation for Chrome**: there's nothing to install, and it doesn't use the skill (see below).
+- **Plugin installation for Chrome**: there's nothing to install. Gemini in Chrome uses the skill you upload in the next part.
 - **Skills file installation**: teaches Gemini how RealtyJuggler works. This is the part everyone needs.
 
 ## Before you start: sign in to Gemini
@@ -16,7 +16,7 @@ There's no Gemini extension to install. Gemini is built into Google Chrome: clic
 
 - Chatting with Gemini about the page you're on is free.
 - Having Gemini click and type in websites for you needs a Google AI Pro or Ultra plan and is available in the US and India only.
-- Gemini in Chrome doesn't use the RealtyJuggler skill. For RealtyJuggler questions, use gemini.google.com and pick the skill, as in "Try it" below.
+- Gemini in Chrome uses the RealtyJuggler skill you upload below, as long as Chrome is signed in to the same Google account. To check, ask it "Do you have the realtyjuggler skill?"
 
 ## Skills file installation
 In Gemini there's one way, and it's the same on every plan: upload the file yourself. Gemini has no public directory to install skills from, and a company can't add a skill for all its staff: each person uploads it (or is invited to it by email).

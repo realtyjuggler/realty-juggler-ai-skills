@@ -45,7 +45,7 @@ Every app below can use the skill to explain RealtyJuggler and give you steps. H
 |---|---|---|---|
 | Claude | Every plan, including Free | Store exists; RealtyJuggler not listed yet | Paid plan + Claude in Chrome extension |
 | ChatGPT | Every plan, using a Project | Store exists; RealtyJuggler not listed yet | ChatGPT Chrome extension, or a paid plan |
-| Gemini | Every plan, including free | No store for skills | Not with the skill |
+| Gemini | Every plan, including free | No store for skills | Google AI Pro or Ultra + Gemini in Chrome, US and India |
 | Grok | Paid plans | No store for skills | No |
 | Copilot | Paid plan (Microsoft 365 Premium) | No public store for skills | Paid plan, in Microsoft Edge, US only |
 
