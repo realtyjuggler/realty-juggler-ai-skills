@@ -9,7 +9,7 @@ Once the skill is installed, you use it by chatting with your AI assistant in pl
 |---|---|
 | Claude | Just ask. Claude opens the skill by itself when you mention RealtyJuggler. |
 | ChatGPT | Ask inside your RealtyJuggler project, not in a regular chat. |
-| Gemini | Start your message with `@realtyjuggler`. |
+| Gemini | Just ask, and mention RealtyJuggler. If it doesn't show "Skills: realtyjuggler", type `/` (or `@`) and pick realtyjuggler first. |
 | Grok | Say "use the realtyjuggler skill" in your message. |
 | Copilot | Say "use the realtyjuggler skill" in your message. |
 
