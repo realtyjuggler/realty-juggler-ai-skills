@@ -1,6 +1,6 @@
 # Installing the RealtyJuggler skill in Gemini
 
-*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked against Google's help pages and tested on the free and Pro plans, 18 December 2026.*
+*A short guide for RealtyJuggler users. Covers Gemini's free plan and paid Google AI plans. Checked against Google's help pages, and the install tested on the free plan, 18 December 2026.*
 
 Do this once, on a computer, at gemini.google.com. It takes about five minutes. There are two parts:
 
@@ -16,7 +16,7 @@ There's no Gemini extension to install. Gemini is built into Google Chrome: clic
 
 - Chatting with Gemini about the page you're on is free.
 - Having Gemini click and type in websites for you needs a Google AI Pro or Ultra plan and is available in the US and India only.
-- Gemini in Chrome uses the RealtyJuggler skill you upload below, as long as Chrome is signed in to the same Google account. To check, ask it "Do you have the realtyjuggler skill?"
+- Gemini in Chrome can use the RealtyJuggler skill you upload below: in our test on a paid plan, with Chrome signed in to the Google account that has the skill, it knew the skill. To check yours, ask it "Do you have the realtyjuggler skill?"
 
 ## Skills file installation
 In Gemini there's one way, and it's the same on every plan: upload the file yourself. Gemini has no public directory to install skills from, and a company can't add a skill for all its staff: each person uploads it (or is invited to it by email).
@@ -32,7 +32,7 @@ In Gemini there's one way, and it's the same on every plan: upload the file your
 5. Check the details Gemini shows, then click "Create". realtyjuggler now shows under "Installed".
 
 ## Try it
-Start a new chat and ask a RealtyJuggler question, for example: "How do I import my contacts from a spreadsheet into RealtyJuggler?" Gemini uses the skill by itself when you mention RealtyJuggler: you'll see "Skills: realtyjuggler" above its answer. If you don't, type `/` (or `@` on newer versions of Gemini), pick realtyjuggler, then ask again.
+Start a new chat and ask a RealtyJuggler question, for example: "How do I import my contacts from a spreadsheet into RealtyJuggler?" Gemini often uses the skill by itself when you mention RealtyJuggler: you'll see "Skills: realtyjuggler" above its answer. If you don't, type `/` (or `@` on newer versions of Gemini), pick realtyjuggler, then ask again.
 
 If an answer sounds general or doesn't match your screen, ask Gemini to "check the realtyjuggler skill files" and answer again.
 

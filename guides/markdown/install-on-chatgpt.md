@@ -40,7 +40,7 @@ RealtyJuggler isn't listed in the directory yet: use way 2 or 3 until it is. Onc
 1. In ChatGPT's left menu, click "Plugins".
 2. Search for RealtyJuggler, click it, then click "Install plugin".
 
-Then ask your RealtyJuggler questions in any chat. ChatGPT uses the plugin by itself when it fits; you can also type @ and pick RealtyJuggler. You don't download anything, and new versions come through the directory.
+Then ask your RealtyJuggler questions in any chat. ChatGPT can use the plugin by itself when it fits, but to be sure it does, type @ and pick RealtyJuggler first. You don't download anything, and new versions come through the directory.
 
 ### Way 2: upload it as a skill (Business, Enterprise, Healthcare and Edu)
 On these work plans, ChatGPT has its own Skills page. Your workspace admin decides whether members can upload skills (admin settings "Enable skills" and "Enable skill uploading"); if you don't see the option, ask them. We haven't tested this way with RealtyJuggler yet.
